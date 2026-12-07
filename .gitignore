@@ -1,0 +1,7 @@
+# Données MySQL Docker
+master/
+slave/
+
+# Fichiers temporaires
+*.log
+*.pid
